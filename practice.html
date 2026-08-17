@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificates Slider</title>
+<style>
+  .certificates {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #fff;
+  }
+
+  .certificates .slider {
+    max-width: 85%;
+    margin: 40px auto;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .certificates .slides {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+  }
+
+  .certificates .slide {
+    min-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+    justify-items: center;
+  }
+
+  .certificates .slide img {
+    width: 100%; /* fill container width */
+    height: 100px; /* keep height automatic */
+    max-width: 160px; /* optional: max size */
+    border-radius: 6px;
+    background: #1e1e1e;
+    border: 1px solid #333;
+    object-fit: cover;
+  }
+
+  /* Responsive for tablet */
+  @media (max-width: 900px) {
+    .certificates {
+      max-width: 80%;
+    }
+    .certificates .slide {
+      grid-template-columns: repeat(3, 1fr);
+      grid-gap: 12px;
+    }
+    .certificates .slide img {
+      width: 100%; /* fill container width */
+      height: 100px;
+    }
+  }
+
+  /* Responsive for mobile */
+  @media (max-width: 700px) {
+    .certificates {
+      max-width: 95%;
+    }
+    .certificates .slide img {
+      width: 100%;
+      height: 100px;
+    }
+  }
+
+  /* Responsive for mobile */
+  @media (max-width: 570px) {
+    .certificates {
+      max-width: 95%;
+    }    
+    .certificates .slide {
+      grid-template-columns: repeat(2, 1fr);
+      grid-gap: 12px;
+    }
+    .certificates .slide img {
+      width: 100%;
+      height: 100px;
+    }
+  }
+
+  .certificates .controls {
+    display: flex;
+    max-width: 100%;
+    justify-content: center;
+    margin-top: 15px;
+    padding: 10px;
+  }
+
+  .certificates .controls button {
+    background: #1e1e1e;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  .certificates .controls button:hover {
+    background: #333;
+  }
+</style>
+</head>
+<body>
+
+<section class="certificates">
+  <h2>Certificates</h2>
+  <div class="slider">
+    <div class="slides" id="slides">
+      <!-- Slide 1 -->
+      <div class="slide">
+        <img src="https://via.placeholder.com/80" alt="Cert 1">
+        <img src="https://via.placeholder.com/80" alt="Cert 2">
+        <img src="https://via.placeholder.com/80" alt="Cert 3">
+        <img src="https://via.placeholder.com/80" alt="Cert 4">
+        <img src="https://via.placeholder.com/80" alt="Cert 5">
+        <img src="https://via.placeholder.com/80" alt="Cert 6">
+        <img src="https://via.placeholder.com/80" alt="Cert 7">
+        <img src="https://via.placeholder.com/80" alt="Cert 8">
+        <img src="https://via.placeholder.com/80" alt="Cert 9">
+        <img src="https://via.placeholder.com/80" alt="Cert 10">
+        <img src="https://via.placeholder.com/80" alt="Cert 11">
+        <img src="https://via.placeholder.com/80" alt="Cert 12">
+        <img src="https://via.placeholder.com/80" alt="Cert 13">
+        <img src="https://via.placeholder.com/80" alt="Cert 14">
+        <img src="https://via.placeholder.com/80" alt="Cert 15">
+      </div>
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img src="https://via.placeholder.com/80" alt="Cert 16">
+        <img src="https://via.placeholder.com/80" alt="Cert 17">
+        <img src="https://via.placeholder.com/80" alt="Cert 18">
+        <img src="https://via.placeholder.com/80" alt="Cert 19">
+        <img src="https://via.placeholder.com/80" alt="Cert 20">
+        <img src="https://via.placeholder.com/80" alt="Cert 21">
+        <img src="https://via.placeholder.com/80" alt="Cert 22">
+        <img src="https://via.placeholder.com/80" alt="Cert 23">
+        <img src="https://via.placeholder.com/80" alt="Cert 24">
+        <img src="https://via.placeholder.com/80" alt="Cert 25">
+        <img src="https://via.placeholder.com/80" alt="Cert 26">
+        <img src="https://via.placeholder.com/80" alt="Cert 27">
+        <img src="https://via.placeholder.com/80" alt="Cert 28">
+        <img src="https://via.placeholder.com/80" alt="Cert 29">
+        <img src="https://via.placeholder.com/80" alt="Cert 30">
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button onclick="prevSlide()">⇐</button> &nbsp;&nbsp;&nbsp;
+    <button onclick="nextSlide()">⇒</button>
+  </div>
+</section>
+
+<script>
+  let currentIndex = 0;
+  const slides = document.getElementById('slides');
+  const totalSlides = document.querySelectorAll('.slide').length;
+
+  function updateSlide() {
+    slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+  }
+
+  function nextSlide() {
+    if (currentIndex < totalSlides - 1) {
+      currentIndex++;
+      updateSlide();
+    }
+  }
+
+  function prevSlide() {
+    if (currentIndex > 0) {
+      currentIndex--;
+      updateSlide();
+    }
+  }
+</script>
+
+</body>
+</html>
