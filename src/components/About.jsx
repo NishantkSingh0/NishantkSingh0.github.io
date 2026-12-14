@@ -1,5 +1,6 @@
 import Reveal from "./Reveal";
 import Tilt from "./Tilt";
+import { asset } from "../lib/asset";
 
 export default function About() {
   return (
@@ -12,7 +13,7 @@ export default function About() {
       <div className="row">
         <div className="image">
           <Tilt>
-            <img draggable="false" src="/Images/proffessional.png" alt="" />
+            <img draggable="false" src={asset("Images/proffessional.png")} alt="" />
           </Tilt>
         </div>
 

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { badges, navLinks } from "../data/content";
+import { asset } from "../lib/asset";
 
 const FIREBASE_URL = "https://resume-builder-suggestions-default-rtdb.firebaseio.com/PortfolioView.json";
 
@@ -56,7 +57,7 @@ export default function Header() {
       <div className="subCont">
         {badges.map((b, i) => (
           <div className="badges" key={i}>
-            <img className="badgeImg" src={b.img} alt={b.alt} />
+            <img className="badgeImg" src={asset(b.img)} alt={b.alt} />
             <div className="message">{b.message}</div>
           </div>
         ))}

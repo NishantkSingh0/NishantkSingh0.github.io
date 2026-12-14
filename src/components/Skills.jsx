@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Reveal from "./Reveal";
 import { skills } from "../data/content";
+import { asset } from "../lib/asset";
 
 function SkillBar({ skill }) {
   const [failed, setFailed] = useState(false);
@@ -9,7 +10,7 @@ function SkillBar({ skill }) {
       <div className="info">
         {!failed && (
           <img
-            src={skill.icon}
+            src={asset(skill.icon)}
             height={skill.h}
             width={skill.w}
             alt={skill.name}

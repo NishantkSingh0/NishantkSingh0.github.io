@@ -9,6 +9,7 @@ import Projects from "./components/Projects";
 import Education from "./components/Education";
 import Certificates from "./components/Certificates";
 import Footer from "./components/Footer";
+import { asset } from "./lib/asset";
 
 export default function App() {
   const [showTop, setShowTop] = useState(false);
@@ -41,7 +42,7 @@ export default function App() {
     const onVisibility = () => {
       document.title = "Portfolio | NishantSingh";
       const fav = document.getElementById("favicon");
-      if (fav) fav.setAttribute("href", "/Images/N.png");
+      if (fav) fav.setAttribute("href", asset("Images/N.png"));
     };
     document.addEventListener("visibilitychange", onVisibility);
     return () => document.removeEventListener("visibilitychange", onVisibility);

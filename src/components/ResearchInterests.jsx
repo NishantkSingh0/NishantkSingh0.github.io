@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import Reveal from "./Reveal";
 import { researchPapers } from "../data/content";
+import { asset } from "../lib/asset";
 
 const INITIAL_COUNT = 15;
 
@@ -30,7 +31,7 @@ export default function ResearchInterests() {
       </h2>
       <div className="Underline2"></div>
       <p className="qoute">
-        Papers I've studied — <b>{researchPapers.length}</b> and counting
+        Targets to study 1 research paper every week (Count <b>{researchPapers.length}</b>)
       </p>
 
       {researchPapers.length > INITIAL_COUNT && (
@@ -56,7 +57,7 @@ export default function ResearchInterests() {
             title={paper.title}
           >
             <div className="thumb">
-              <img src={paper.img} alt={paper.title} loading="lazy" draggable="false" />
+              <img src={asset(paper.img)} alt={paper.title} loading="lazy" draggable="false" />
               <div className="overlay">
                 <i className="fas fa-external-link-alt"></i> arXiv:{paper.id}
               </div>

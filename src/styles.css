@@ -831,7 +831,7 @@ header .navbar ul li a:hover {
   border-radius: 50%;
   z-index: 100;
 
-  background-image: url("/Images/HU logo.jpeg"); /* put image path */
+  background-image: url("./assets/logos/HU logo.jpeg"); /* put image path */
   background-size: cover;   /* fit inside circle */
   background-position: center;
 }
@@ -848,7 +848,7 @@ header .navbar ul li a:hover {
   border-radius: 50%;
   z-index: 100;
 
-  background-image: url("/Images/ROVO.png"); /* put image path */
+  background-image: url("./assets/logos/ROVO.png"); /* put image path */
   background-size: cover;   /* fit inside circle */
   background-position: center;
 }
@@ -865,7 +865,7 @@ header .navbar ul li a:hover {
   border-radius: 50%;
   z-index: 100;
 
-  background-image: url("/Images/oaknore.png"); /* put image path */
+  background-image: url("./assets/logos/oaknore.png"); /* put image path */
   background-size: cover;   /* fit inside circle */
   background-position: center;
 }
@@ -882,7 +882,7 @@ header .navbar ul li a:hover {
   border-radius: 50%;
   z-index: 100;
 
-  background-image: url("/Images/ATG.png"); /* put image path */
+  background-image: url("./assets/logos/ATG.png"); /* put image path */
   background-size: cover;   /* fit inside circle */
   background-position: center;
 }
@@ -899,7 +899,7 @@ header .navbar ul li a:hover {
   border-radius: 50%;
   z-index: 100;
 
-  background-image: url("/Images/OnleiTech.jpg"); /* put image path */
+  background-image: url("./assets/logos/OnleiTech.jpg"); /* put image path */
   background-size: cover;   /* fit inside circle */
   background-position: center;
 }

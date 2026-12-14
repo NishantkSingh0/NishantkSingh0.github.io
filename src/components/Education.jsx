@@ -1,5 +1,6 @@
 import Reveal from "./Reveal";
 import { education } from "../data/content";
+import { asset } from "../lib/asset";
 
 export default function Education() {
   return (
@@ -14,7 +15,7 @@ export default function Education() {
         {education.map((ed, i) => (
           <Reveal key={ed.degree} className="box" delay={i * 200}>
             <div className="image">
-              <img draggable="false" src={ed.img} alt={ed.alt} />
+              <img draggable="false" src={asset(ed.img)} alt={ed.alt} />
             </div>
             <div className="content">
               <h3>{ed.degree}</h3>

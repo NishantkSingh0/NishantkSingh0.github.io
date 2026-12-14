@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { asset } from "../lib/asset";
 
 const formatTime = (s) => {
   if (!s || Number.isNaN(s)) return "0:00";
@@ -21,7 +22,7 @@ export default function MusicPlayer() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    const audio = new Audio("/vibeAsset.mp3");
+    const audio = new Audio(asset("vibeAsset.mp3"));
     audioRef.current = audio;
 
     const onMeta = () => {
