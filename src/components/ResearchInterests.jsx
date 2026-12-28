@@ -32,7 +32,7 @@ export default function ResearchInterests() {
       <div className="Underline2"></div>
       <p className="qoute">
         Aiming to read one research paper every week. <br /> Explored over
-        <span className="text-blue-500 font-semibold">{researchPapers.length}</span>
+        &nbsp; <span className="text-blue-500 font-semibold">{researchPapers.length}</span>&nbsp; 
         research papers so far.
       </p>
       {researchPapers.length > INITIAL_COUNT && (
