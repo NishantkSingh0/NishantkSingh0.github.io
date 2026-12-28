@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "deploy": "vite build && gh-pages -d dist -t"
+    "deploy": "vite build && gh-pages -d docs -t"
   },
   "dependencies": {
     "react": "^19.3.1",
