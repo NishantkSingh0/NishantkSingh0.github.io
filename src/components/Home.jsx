@@ -13,8 +13,8 @@ export default function Home() {
     e.preventDefault();
     const target = document.getElementById("about");
     if (!target) return;
-    if (lenis) lenis.scrollTo(target, { offset: -65, duration: 1.4 });
-    else window.scrollTo({ top: target.offsetTop - 65, behavior: "smooth" });
+    if (lenis) lenis.scrollTo(target, { offset: 0, duration: 1.4 });
+    else window.scrollTo({ top: target.offsetTop - 100, behavior: "smooth" });
   };
 
   return (

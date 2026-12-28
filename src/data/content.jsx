@@ -186,13 +186,16 @@ export const researchPapers = [
   { id: "1706.03762", title: "Attention Is All You Need", img: "/ResearchPapers/1706.03762.png" },
   { id: "1810.04805", title: "BERT: Pre-training of Deep Bidirectional Transformers", img: "/ResearchPapers/1810.04805.png" },
   { id: "2010.11929", title: "An Image is Worth 16x16 Words: ViT", img: "/ResearchPapers/2010.11929.png" },
-  { id: "1512.03385", title: "Deep Residual Learning for Image Recognition (ResNet)", img: "/ResearchPapers/1512.03385.png" },
   { id: "1505.04597", title: "U-Net: Convolutional Networks for Biomedical Image Segmentation", img: "/ResearchPapers/1505.04597.png" },
+  { id: "2006.12694", title: "Limits of Transfer Learning", img: "/ResearchPapers/2006.12694.png" },
+  { id: "2604.27820", title: ".OG: A Native File Format for the Agentic Era", img: "/ResearchPapers/2604.27820.png" },
   { id: "1406.2661", title: "Generative Adversarial Nets", img: "/ResearchPapers/1406.2661.png" },
   { id: "1312.6114", title: "Auto-Encoding Variational Bayes", img: "/ResearchPapers/1312.6114.png" },
+  { id: "2203.02155", title: "Training language models to follow instructions with human feedback", img: "/ResearchPapers/2203.02155.png" },
   { id: "2106.09685", title: "LoRA: Low-Rank Adaptation of Large Language Models", img: "/ResearchPapers/2106.09685.png" },
   { id: "2005.11401", title: "Retrieval-Augmented Generation for Knowledge-Intensive NLP", img: "/ResearchPapers/2005.11401.png" },
   { id: "2005.14165", title: "Language Models are Few-Shot Learners (GPT-3)", img: "/ResearchPapers/2005.14165.png" },
+  { id: "2604.17400", title: "Phase-Scheduled Multi-Agent Systems for Token-Efficient Coordination", img: "/ResearchPapers/2604.17400.png" },
 ];
 
 export const projects = [

@@ -65,10 +65,10 @@ html::-webkit-scrollbar {
   width: 0.8rem;
 }
 html::-webkit-scrollbar-track {
-  background: rgb(235, 202, 245);
+  background: rgb(202, 224, 245);
 }
 html::-webkit-scrollbar-thumb {
-  background: #420177;
+  background: #0c56c4;
 }
 
 /* pre loader start */
@@ -110,8 +110,8 @@ header {
   display: flex;
   margin-top: 10px;
 }
-#home, #about, #skills, #experience, #work, #education, #Achievements {
-  scroll-margin-top: 200px;
+#home, #about, #skills, #experience, #work, #education, #research, #certificates, #Achievements {
+  scroll-margin-top: 100px;
 }
 section {
   min-height: 100vh;
@@ -1307,16 +1307,10 @@ header .navbar ul li a:hover {
     gap: 10px;
     justify-items: center;
 
-    /* Scroll reveal base */
-    opacity: 0;
-    transform: translateY(40px);
-    transition: opacity 0.7s ease, transform 0.7s ease;
-  }
-
-  /* Revealed state */
-  .certificates .slide.reveal {
-    opacity: 1;
-    transform: translateY(0);
+    /* Scroll reveal — CSS scroll-driven, no JS state */
+    animation: rvl-in 0.7s ease both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
   }
 
 
@@ -1709,15 +1703,22 @@ form .button-area {
 }
 /* ==== React port additions ==== */
 
-/* Scroll-reveal (ScrollReveal equivalent: origin top, 80px, 1000ms) */
-.rvl {
-  opacity: 0;
-  transform: translateY(-80px);
-  transition: opacity 1s ease, transform 1s ease;
+/* Scroll-reveal: subtle fade + rise, driven by scroll position.
+   No JS state — refresh always lands on the correct progress. */
+@keyframes rvl-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
-.rvl.rvl-show {
-  opacity: 1;
-  transform: translateY(0);
+.rvl {
+  animation: rvl-in 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 40%;
 }
 
 /* Tilt wrapper should fill project boxes */

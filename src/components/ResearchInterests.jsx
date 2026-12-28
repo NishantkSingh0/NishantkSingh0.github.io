@@ -31,9 +31,10 @@ export default function ResearchInterests() {
       </h2>
       <div className="Underline2"></div>
       <p className="qoute">
-        Targets to study 1 research paper every week (Count <b>{researchPapers.length}</b>)
+        Aiming to read one research paper every week. <br /> Explored over
+        <span className="text-blue-500 font-semibold">{researchPapers.length}</span>
+        research papers so far.
       </p>
-
       {researchPapers.length > INITIAL_COUNT && (
         <div className="research-filter">
           <i className="fas fa-search"></i>

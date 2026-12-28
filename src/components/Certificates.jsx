@@ -1,31 +1,8 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { certSlides } from "../data/content";
 
 export default function Certificates() {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const slideRefs = useRef([]);
-
-  // once-only reveal per slide, staggered like the original
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("reveal");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.3 }
-    );
-    slideRefs.current.forEach((slide, i) => {
-      if (slide) {
-        slide.style.transitionDelay = `${i * 0.25}s`;
-        observer.observe(slide);
-      }
-    });
-    return () => observer.disconnect();
-  }, []);
 
   return (
     <section className="certificates" id="certificates">
@@ -36,7 +13,7 @@ export default function Certificates() {
       <div className="slider">
         <div className="slides" id="slides" style={{ transform: `translateX(-${currentIndex * 100}%)` }}>
           {certSlides.map((slide, s) => (
-            <div className="slide" key={s} ref={(el) => (slideRefs.current[s] = el)}>
+            <div className="slide" key={s}>
               {slide.map((cert, c) => (
                 <img
                   key={c}

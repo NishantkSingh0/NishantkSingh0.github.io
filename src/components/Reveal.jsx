@@ -1,37 +1,14 @@
-import { useEffect, useRef, useState } from "react";
-
 /**
- * IntersectionObserver-based replacement for ScrollReveal:
- * slides in from top (80px) over 1s, re-triggers on re-entry
- * unless `once` is set (mirrors reset:true / cert slides).
+ * Minimal scroll-reveal — pure CSS scroll-driven animation
+ * (animation-timeline: view() in styles.css). No JS state, so a page
+ * refresh can never leave content hidden or shifted: the browser
+ * derives animation progress from the actual scroll position.
  */
-export default function Reveal({ children, className = "", delay = 0, once = false, as: Tag = "div" }) {
-  const ref = useRef(null);
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          if (once) observer.unobserve(el);
-        } else if (!once) {
-          setVisible(false);
-        }
-      },
-      { threshold: 0.1 }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [once]);
-
+export default function Reveal({ children, className = "", delay = 0, as: Tag = "div" }) {
   return (
     <Tag
-      ref={ref}
-      className={`rvl ${visible ? "rvl-show" : ""} ${className}`}
-      style={{ transitionDelay: delay ? `${delay}ms` : undefined }}
+      className={`rvl ${className}`}
+      style={delay ? { animationDelay: `${delay}ms` } : undefined}
     >
       {children}
     </Tag>
