@@ -2,15 +2,19 @@ import Particles from "./Particles";
 import MusicPlayer from "./MusicPlayer";
 import Reveal from "./Reveal";
 import useTyping from "../hooks/useTyping";
+import { useLenis } from "lenis/react";
 import { socials, typingStrings } from "../data/content";
 
 export default function Home() {
   const typed = useTyping(typingStrings);
+  const lenis = useLenis();
 
   const scrollToAbout = (e) => {
     e.preventDefault();
     const target = document.getElementById("about");
-    if (target) window.scrollTo({ top: target.offsetTop - 65, behavior: "smooth" });
+    if (!target) return;
+    if (lenis) lenis.scrollTo(target, { offset: -65, duration: 1.4 });
+    else window.scrollTo({ top: target.offsetTop - 65, behavior: "smooth" });
   };
 
   return (
@@ -19,10 +23,10 @@ export default function Home() {
         <Particles />
         <div className="content" style={{ marginTop: "50px" }}>
           <Reveal delay={200}>
-            <h2>
+            <h1>
               Hi There,
               <br /> I'm Nishant Singh<span></span>
-            </h2>
+            </h1>
           </Reveal>
           <Reveal delay={200}>
             <p>

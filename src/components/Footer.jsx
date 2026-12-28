@@ -1,10 +1,15 @@
+import { useLenis } from "lenis/react";
 import { socials } from "../data/content";
 
 export default function Footer() {
+  const lenis = useLenis();
+
   const scrollTo = (e, id) => {
     e.preventDefault();
     const target = document.getElementById(id);
-    if (target) window.scrollTo({ top: target.offsetTop - 65, behavior: "smooth" });
+    if (!target) return;
+    if (lenis) lenis.scrollTo(target, { offset: -65, duration: 1.4 });
+    else window.scrollTo({ top: target.offsetTop - 65, behavior: "smooth" });
   };
 
   return (
@@ -77,7 +82,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <h1 className="credit">Let's Connect..</h1>
+      <h2 className="credit">Let's Connect..</h2>
     </section>
   );
 }

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useLenis } from "lenis/react";
 import { badges, navLinks } from "../data/content";
 import { asset } from "../lib/asset";
 
@@ -46,10 +47,14 @@ export default function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const lenis = useLenis();
+
   const handleNavClick = (e, id) => {
     e.preventDefault();
     const target = document.getElementById(id);
-    if (target) window.scrollTo({ top: target.offsetTop - 65, behavior: "smooth" });
+    if (!target) return;
+    if (lenis) lenis.scrollTo(target, { offset: -65, duration: 1.4 });
+    else window.scrollTo({ top: target.offsetTop - 65, behavior: "smooth" });
   };
 
   return (
@@ -57,7 +62,7 @@ export default function Header() {
       <div className="subCont">
         {badges.map((b, i) => (
           <div className="badges" key={i}>
-            <img className="badgeImg" src={asset(b.img)} alt={b.alt} />
+            <img className="badgeImg" src={asset(b.img)} alt={b.alt} loading="lazy" decoding="async" />
             <div className="message">{b.message}</div>
           </div>
         ))}

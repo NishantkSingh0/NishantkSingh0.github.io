@@ -14,7 +14,7 @@ export default function Projects() {
         {projects.map((p, i) => (
           <Reveal key={p.title} className="box" delay={i * 150}>
             <Tilt className="tilt-fill">
-              <img draggable="false" src={asset(p.img)} alt={p.title} />
+              <img draggable="false" src={asset(p.img)} alt={p.title} loading="lazy" decoding="async" />
               <div className="content">
                 <div className="tag">
                   <h3>{p.title}</h3>

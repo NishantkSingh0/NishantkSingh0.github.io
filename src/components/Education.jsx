@@ -5,9 +5,9 @@ import { asset } from "../lib/asset";
 export default function Education() {
   return (
     <section className="education" id="education">
-      <h1 className="heading">
+      <h2 className="heading">
         <i className="fas fa-graduation-cap"></i> My <span>Education</span>
-      </h1>
+      </h2>
       <div className="Underline3"></div>
       <p className="qoute">Degrees measure credentials, but skills paint the canvas of innovation and expertise.</p>
 
@@ -15,7 +15,7 @@ export default function Education() {
         {education.map((ed, i) => (
           <Reveal key={ed.degree} className="box" delay={i * 200}>
             <div className="image">
-              <img draggable="false" src={asset(ed.img)} alt={ed.alt} />
+              <img draggable="false" src={asset(ed.img)} alt={ed.alt} loading="lazy" decoding="async" />
             </div>
             <div className="content">
               <h3>{ed.degree}</h3>

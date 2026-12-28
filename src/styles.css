@@ -45,7 +45,6 @@ iframe {
 html {
   font-size: 62.5%;
   overflow-x: hidden;
-  scroll-behavior: smooth;
 }
 body {
   /* background: #6ee682; */
@@ -363,12 +362,12 @@ header .navbar ul li a:hover {
 .home .image img:hover {
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
 }
-.home .content h2 {
+.home .content h1 {
   font-size: 5rem;
   font-weight: 800;
   color: #E0E0E0;
 }
-.home .content h2 span {
+.home .content h1 span {
   font-size: 5rem;
   font-weight: 800;
   color: #301b08;

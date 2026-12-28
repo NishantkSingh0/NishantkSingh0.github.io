@@ -29,9 +29,9 @@ export default function Certificates() {
 
   return (
     <section className="certificates" id="certificates">
-      <h1 className="heading">
+      <h2 className="heading">
         <i className="fa-solid fa-medal"></i> My <span>Certifications</span>
-      </h1>
+      </h2>
       <div className="Underline3"></div>
       <div className="slider">
         <div className="slides" id="slides" style={{ transform: `translateX(-${currentIndex * 100}%)` }}>
@@ -41,7 +41,9 @@ export default function Certificates() {
                 <img
                   key={c}
                   src={cert.src}
-                  alt={`Cert ${s * 15 + c + 1}`}
+                  alt={`Nishant Singh certification ${s * 15 + c + 1}`}
+                  loading="lazy"
+                  decoding="async"
                   className={cert.hideOnMobile ? "HideOnMobile" : ""}
                   style={{ cursor: "pointer" }}
                   onClick={() => window.open(cert.link, "_blank")}

@@ -13,7 +13,9 @@ function SkillBar({ skill }) {
             src={asset(skill.icon)}
             height={skill.h}
             width={skill.w}
-            alt={skill.name}
+            alt={`${skill.name} — Nishant Singh skill`}
+            loading="lazy"
+            decoding="async"
             onError={() => setFailed(true)}
           />
         )}
