@@ -27,12 +27,12 @@ export default function About() {
           <Reveal delay={200}>
             <p className="Para">
               <i>
-                Passionate about building intelligent, production-ready AI systems with a strong focus on Deep Learning.
-                Experienced across Computer Vision, Transformers, GANs, VAEs, and Retrieval-Augmented Generation (RAG).
-                Skilled in designing models from scratch and fine-tuning architectures such as BERT, T5, YOLO, VGG,
-                ResNet, R-CNN, and U-Net. Proficient in core machine learning methodologies and modern NLP frameworks
-                including LangChain, Transformers, and LangGraph. Experienced in deploying scalable AI applications
-                using Flask, Gradio, and Streamlit. My end-to-end projects on GitHub and Kaggle demonstrate practical,
+                Passionate about building intelligent, production-ready AI systems with a strong focus on Deep Learning. &nbsp;
+                Experienced across Computer Vision, Transformers, GANs, VAEs, and Retrieval-Augmented Generation (RAG). &nbsp;
+                Skilled in designing models from scratch and fine-tuning architectures such as BERT, T5, YOLO, VGG, &nbsp;
+                ResNet, R-CNN, and U-Net. Proficient in core machine learning methodologies and modern NLP frameworks &nbsp;
+                including LangChain, Transformers, and LangGraph. Experienced in deploying scalable AI applications &nbsp;
+                using Flask, Gradio, and Streamlit. My end-to-end projects on GitHub and Kaggle demonstrate practical, &nbsp;
                 real-world AI solutions.
               </i>
             </p>

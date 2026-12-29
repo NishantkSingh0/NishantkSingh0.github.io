@@ -1279,118 +1279,185 @@ header .navbar ul li a:hover {
     color: #0f8adb;
   }
   .certificates {
-    font-family: Arial, sans-serif;
     background: #121212;
     color: #fff;
   }
-
-  .certificates .slider {
-    max-width: 85%;
-    margin: 0 auto;
-    padding: 20px;
-    position: relative;
-    overflow: hidden;
+  .certificates .cert-intro,
+  .certificates .cert-grid,
+  .certificates .cert-filters {
+    text-transform: none;
   }
-
-  /* Slider track */
-  .certificates .slides {
+  .certificates .cert-intro {
+    max-width: 80rem;
+    margin: 0 auto 2.5rem;
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: #b3b3b3;
+  }
+  .certificates .cert-filters {
     display: flex;
-    transition: transform 0.6s ease-in-out;
-    will-change: transform;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
   }
-
-  /* Each slide (row) */
-  .certificates .slide {
-    min-width: 100%;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 10px;
-    justify-items: center;
-
-    /* Scroll reveal — CSS scroll-driven, no JS state */
-    animation: rvl-in 0.7s ease both;
-    animation-timeline: view();
-    animation-range: entry 0% entry 40%;
-  }
-
-
-  .certificates .slide img {
-    width: 100%; /* fill container width */
-    height: 100px; /* keep height automatic */
-    max-width: 160px; /* optional: max size */
-    border-radius: 6px;
+  .certificates .cert-filters button {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.35rem;
+    color: #d0d0d0;
     background: #1e1e1e;
     border: 1px solid #333;
-    object-fit: cover;
-  }
-
-  .certificates .HideOnMobile{
-    display: block;
-  }
-
-  /* Responsive for tablet */
-  @media (max-width: 900px) {
-    .certificates .slider {
-      max-width: 80%;
-    }
-    .certificates .slide {
-      grid-template-columns: repeat(3, 1fr);
-      grid-gap: 12px;
-    }
-    .certificates .slide img {
-      width: 100%; /* fill container width */
-      height: 100px;
-    }
-  }
-
-  /* Responsive for mobile */
-  @media (max-width: 700px) {
-    .certificates .slider{
-      max-width: 95%;
-    }
-    .certificates .slide img {
-      width: 100%;
-      height: 100px;
-    }
-  }
-
-  /* Responsive for mobile */
-  @media (max-width: 570px) {
-    .certificates .HideOnMobile{
-      display: none;
-    }
-    .certificates .slider{
-      max-width: 95%;
-    }    
-    .certificates .slide {
-      grid-template-columns: repeat(2, 1fr);
-      grid-gap: 12px;
-    }
-    .certificates .slide img {
-      width: 100%;
-      height: 80px; /* keep height automatic */
-      max-width: 140px;
-    }
-  }
-
-  .certificates .controls {
-    display: flex;
-    max-width: 100%;
-    justify-content: center;
-    margin-top: 15px;
-    padding: 10px;
-  }
-
-  .certificates .controls button {
-    background: #1e1e1e;
-    color: #fff;
-    border: none;
-    padding: 8px 16px;
+    border-radius: 999px;
+    padding: 0.7rem 1.6rem;
     cursor: pointer;
-    border-radius: 4px;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
   }
-  .certificates .controls button:hover {
-    background: #333;
+  .certificates .cert-filters button:hover {
+    border-color: #0f8adb;
+    color: #fff;
+  }
+  .certificates .cert-filters button.active {
+    background: #0f8adb;
+    border-color: #0f8adb;
+    color: #fff;
+  }
+  .certificates .cert-filters .count {
+    margin-left: 0.4rem;
+    font-size: 1.1rem;
+    opacity: 0.75;
+  }
+  .certificates .cert-grid {
+    list-style: none;
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(24rem, 1fr));
+    gap: 2rem;
+  }
+  .certificates .cert-grid li.is-collapsed {
+    display: none;
+  }
+  .certificates .cert-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #1b1b1b;
+    border: 1px solid #2c2c2c;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    animation: rvl-in 0.7s ease both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 30%;
+  }
+  .certificates .cert-card:hover {
+    transform: translateY(-4px);
+    border-color: #0f8adb;
+    box-shadow: 0 10px 24px rgba(15, 138, 219, 0.15);
+  }
+  .certificates .cert-thumb {
+    display: block;
+    aspect-ratio: 4 / 3;
+    background: #f4f4f4;
+    overflow: hidden;
+  }
+  .certificates .cert-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.4s ease;
+  }
+  .certificates .cert-card:hover .cert-thumb img {
+    transform: scale(1.04);
+  }
+  .certificates .cert-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 1.4rem 1.6rem 1.6rem;
+  }
+  .certificates .cert-body h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.55rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #f0f0f0;
+    text-transform: none;
+  }
+  .certificates .cert-issuer {
+    font-family: "Nunito", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #4fb3f6;
+  }
+  .certificates .cert-issuer span {
+    font-weight: 600;
+    color: #9e9e9e;
+  }
+  .certificates .cert-meta {
+    margin-top: auto;
+    padding-top: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.25rem;
+    color: #9e9e9e;
+  }
+  .certificates .cert-meta a {
+    color: #d0d0d0;
+    font-weight: 600;
+    transition: color 0.2s;
+  }
+  .certificates .cert-meta a:hover {
+    color: #0f8adb;
+  }
+  .certificates .cert-meta a i {
+    font-size: 1rem;
+    margin-left: 0.3rem;
+  }
+  .certificates .cert-more {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+  }
+  .certificates .cert-more button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.4rem;
+    color: #fff;
+    background: transparent;
+    border: 1px solid #0f8adb;
+    border-radius: 999px;
+    padding: 0.9rem 2.4rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .certificates .cert-more button:hover {
+    background: #0f8adb;
+  }
+
+  @media (max-width: 570px) {
+    .certificates .cert-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.2rem;
+    }
+    .certificates .cert-body {
+      padding: 1rem 1.1rem 1.2rem;
+    }
+    .certificates .cert-body h3 {
+      font-size: 1.35rem;
+    }
+    .certificates .cert-issuer,
+    .certificates .cert-meta {
+      font-size: 1.15rem;
+    }
   }
 
 /* Certification section ends */
