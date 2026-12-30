@@ -214,7 +214,7 @@ export const projects = [
   },
   {
     title: "Meta-Llama-3-8B-Instruct",
-    img: "/Images/DebateWorkflow.jpg",
+    img: "/Images/DebateWorkflow.webp",
     desc: "Let's Debate LLM-Scientist with LLM-Philosopher... and decide winner by LLM-Judge",
     links: [
       { label: "View", icon: "fas fa-eye", href: "#" },
@@ -253,21 +253,21 @@ export const projects = [
 
 export const fullstackProjects = [
   {
-    id: "oaknore",
-    name: "Crafted Oak & Ore",
-    tag: "Luxury Furniture · Atelier",
-    emoji: "🪑",
-    gradientClass: "bg-[linear-gradient(140deg,#141a2e,#3d4a76_55%,#8ea0cf)]",
+    id: "pms",
+    name: "Property Management System",
+    tag: "Enterprise PMS · Full Stack",
+    emoji: "🏢",
+    gradientClass: "bg-[linear-gradient(140deg,#141a2e,#245b75_55%,#80b9c9)]",
     about:
-      "A luxury furniture and interiors platform featuring bespoke collections, custom enquiries, departmental workflows and integrated IMS operations.",
-    navigateUrl: "https://www.google.com/search?q=crafted+oak+and+ore",
+      "A comprehensive enterprise Property Management System featuring centralized property operations, employee management, booking workflows, departmental coordination, automated email notifications, role-based access control, and integrated business management tools.",
+    navigateUrl: "https://www.oaknore.in/login",
     githubUrl: "Private",
     images: [
-      "/Fullstack/oaknore-1.jpg",
-      "/Fullstack/oaknore-2.jpg",
-      "/Fullstack/oaknore-3.jpg",
-      "/Fullstack/oaknore-4.jpg",
-      "/Fullstack/oaknore-5.jpg",
+      "/Fullstack/oaknore-pms-1.webp",
+      "/Fullstack/oaknore-pms-2.webp",
+      "/Fullstack/oaknore-pms-3.webp",
+      "/Fullstack/oaknore-pms-4.webp",
+      "/Fullstack/oaknore-pms-5.webp",
     ],
   },
   {
@@ -281,9 +281,15 @@ export const fullstackProjects = [
     navigateUrl: "https://ims.oaknore.in/",
     githubUrl: "Private",
     images: [
-      "/Fullstack/ims-1.jpg",
-      "/Fullstack/ims-2.jpg",
-      "/Fullstack/ims-3.jpg",
+      "/Fullstack/ims-1.webp",
+      "/Fullstack/ims-2.webp",
+      "/Fullstack/ims-3.webp",
+      "/Fullstack/ims-4.webp",
+      "/Fullstack/ims-5.webp",
+      "/Fullstack/ims-6.webp",
+      "/Fullstack/ims-7.webp",
+      "/Fullstack/ims-8.webp",
+      "/Fullstack/ims-9.webp",
     ],
   },
   {
@@ -297,8 +303,8 @@ export const fullstackProjects = [
     navigateUrl: "https://www.schedular.pro/",
     githubUrl: "Private",
     images: [
-      "/Fullstack/schedularpro-1.jpg",
-      "/Fullstack/schedularpro-2.jpg",
+      "/Fullstack/schedularpro-1.webp",
+      "/Fullstack/schedularpro-2.webp",
     ],
   },
   {
@@ -312,8 +318,9 @@ export const fullstackProjects = [
     navigateUrl: "https://www.google.com/search?q=the+bronze+company",
     githubUrl: "Private",
     images: [
-      "/Fullstack/bronzeco-1.jpg",
-      "/Fullstack/bronzeco-2.jpg",
+      "/Fullstack/bronzeco-1.webp",
+      "/Fullstack/bronzeco-2.webp",
+      "/Fullstack/bronzeco-3.webp",
     ],
   },
   {
@@ -327,10 +334,10 @@ export const fullstackProjects = [
     navigateUrl: "https://www.google.com/search?q=royal+designs+org",
     githubUrl: "Private",
     images: [
-      "/Fullstack/royaldesigns-1.jpg",
-      "/Fullstack/royaldesigns-2.jpg",
-      "/Fullstack/royaldesigns-3.jpg",
-      "/Fullstack/royaldesigns-4.jpg",
+      "/Fullstack/royaldesigns-1.webp",
+      "/Fullstack/royaldesigns-2.webp",
+      "/Fullstack/royaldesigns-3.webp",
+      "/Fullstack/royaldesigns-4.webp",
     ],
   },
   {
@@ -344,8 +351,13 @@ export const fullstackProjects = [
     navigateUrl: "https://hrm.oaknore.in",
     githubUrl: "Private",
     images: [
-      "/Fullstack/oaknore-hrm-1.jpg",
-      "/Fullstack/oaknore-hrm-2.jpg",
+      "/Fullstack/oaknore-hrm-1.webp",
+      "/Fullstack/oaknore-hrm-2.webp",
+      "/Fullstack/oaknore-hrm-3.webp",
+      "/Fullstack/oaknore-hrm-4.webp",
+      "/Fullstack/oaknore-hrm-5.webp",
+      "/Fullstack/oaknore-hrm-6.webp",
+      "/Fullstack/oaknore-hrm-7.webp",
     ],
   },
 ]
