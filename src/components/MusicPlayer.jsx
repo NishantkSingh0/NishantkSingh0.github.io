@@ -9,7 +9,7 @@ const formatTime = (s) => {
 };
 
 /**
- * React port of player.html — expanding disc music player
+ * React port of player.html, expanding disc music player
  * that plays the bundled vibeAsset.mp3.
  */
 export default function MusicPlayer() {

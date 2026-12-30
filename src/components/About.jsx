@@ -13,7 +13,7 @@ export default function About() {
       <div className="row">
         <div className="image">
           <Tilt>
-            <img draggable="false" src={asset("Images/proffessional.webp")} alt="Nishant Singh — Data Scientist and AI Engineer" loading="lazy" decoding="async" />
+            <img draggable="false" src={asset("Images/proffessional.webp")} alt="Nishant Singh, Data Scientist and AI Engineer" loading="lazy" decoding="async" />
           </Tilt>
         </div>
 

@@ -1771,7 +1771,7 @@ form .button-area {
 /* ==== React port additions ==== */
 
 /* Scroll-reveal: subtle fade + rise, driven by scroll position.
-   No JS state — refresh always lands on the correct progress. */
+   No JS state, refresh always lands on the correct progress. */
 @keyframes rvl-in {
   from {
     opacity: 0;

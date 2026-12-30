@@ -6,7 +6,7 @@ import { asset } from "../lib/asset";
 const INITIAL_COUNT = 15;
 
 /**
- * Research papers read — built to scale to 50-100+ entries:
+ * Research papers read, built to scale to 50-100+ entries:
  * compact thumbnail grid, live filter, and show-all collapse.
  * Each card shows the paper's first page + links to arXiv.
  */

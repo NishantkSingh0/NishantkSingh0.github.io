@@ -39,7 +39,7 @@ export default function App() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // scroll animations: none — handled by pure CSS (animation-timeline: view())
+  // scroll animations: none, handled by pure CSS (animation-timeline: view())
   // so refresh can never desync positions
 
   // restore title / favicon on tab visibility (same as original)

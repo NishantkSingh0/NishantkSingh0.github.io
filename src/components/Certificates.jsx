@@ -19,7 +19,7 @@ export default function Certificates() {
       <div className="Underline3"></div>
       <p className="cert-intro">
         {certificates.length} verified certifications earned by Nishant Singh in Artificial Intelligence, Machine Learning,
-        Large Language Models, Data Science, Cloud Computing and Software Development — from NVIDIA, IBM, Google, NPTEL
+        Large Language Models, Data Science, Cloud Computing and Software Development, from NVIDIA, IBM, Google, NPTEL
         (IIT Madras &amp; IIT Kanpur), Deloitte, BCG X, Tata, British Airways, Lloyds Banking Group and more.
       </p>
 
