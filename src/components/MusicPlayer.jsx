@@ -72,34 +72,34 @@ export default function MusicPlayer() {
   };
 
   return (
-    <div className="player-body">
-      <div className="music-player">
-        <div className={`spinning-disc ${playing ? "spinning" : ""}`}>
-          <div className="star" style={{ top: "20%", left: "30%" }}></div>
-          <div className="star" style={{ top: "30%", left: "70%" }}></div>
-          <div className="star" style={{ top: "60%", left: "20%" }}></div>
-          <div className="star" style={{ top: "40%", left: "80%" }}></div>
-          <div className="star" style={{ top: "70%", left: "50%" }}></div>
-          <div className="star" style={{ top: "15%", left: "60%" }}></div>
+    <div className="flex h-full items-center justify-center font-sans">
+      <div className="group/music relative w-[180px] transition-all duration-300 hover:w-[280px]">
+        <div className={`relative z-[2] mx-auto mb-0 size-[120px] overflow-hidden rounded-full bg-black shadow-[0_4px_15px_rgba(0,0,0,0.5)] transition-all duration-300 after:absolute after:left-1/2 after:top-1/2 after:z-[3] after:size-[20px] after:-translate-x-1/2 after:-translate-y-1/2 after:rounded-full after:bg-white after:shadow-[0_0_0_4px_rgba(150,150,150,0.5)] ${playing ? "animate-[rotate_6s_linear_infinite]" : ""}`}>
+          <div className="absolute left-[30%] top-[20%] size-[2px] rounded-full bg-white"></div>
+          <div className="absolute left-[70%] top-[30%] size-[2px] rounded-full bg-white"></div>
+          <div className="absolute left-[20%] top-[60%] size-[2px] rounded-full bg-white"></div>
+          <div className="absolute left-[80%] top-[40%] size-[2px] rounded-full bg-white"></div>
+          <div className="absolute left-1/2 top-[70%] size-[2px] rounded-full bg-white"></div>
+          <div className="absolute left-[60%] top-[15%] size-[2px] rounded-full bg-white"></div>
         </div>
 
-        <div className="player-controls">
-          <div className="player-info">
-            <div className="track-info" style={{ paddingTop: "8px" }}>
-              <p className="track-name">नमामि शमिशान्</p>
-              <p className="artist-name">Religious India</p>
+        <div className="relative z-[1] -mt-[25px] flex items-center justify-center rounded-[20px] bg-white px-[20px] py-[12px] shadow-[0_4px_15px_rgba(0,0,0,0.2)] transition-all duration-300 group-hover/music:pt-[20px]">
+          <div className="max-h-0 w-full overflow-hidden opacity-0 transition-all duration-300 group-hover/music:mb-[10px] group-hover/music:max-h-[100px] group-hover/music:opacity-100">
+            <div className="mb-[10px] pt-[8px] text-center">
+              <p className="m-0 text-[14px] font-bold">नमामि शमिशान्</p>
+              <p className="m-0 text-[12px] text-[#666]">Religious India</p>
             </div>
-            <div className="progress-container" onClick={seek}>
-              <div className="progress-bar" style={{ width: `${progress}%` }}></div>
+            <div className="mb-[5px] h-[6px] w-full cursor-pointer overflow-hidden rounded-[3px] bg-[#e0e0e0]" onClick={seek}>
+              <div className="h-full rounded-[3px] bg-gradient-to-r from-purple-700 to-purple-400 transition-[width] duration-100" style={{ width: `${progress}%` }}></div>
             </div>
-            <div className="time-display">
-              <span className="current-time">{formatTime(current)}</span>
-              <span className="total-time">{formatTime(duration)}</span>
+            <div className="flex justify-between text-[10px] text-[#666]">
+              <span>{formatTime(current)}</span>
+              <span>{formatTime(duration)}</span>
             </div>
-            {error && <div className="error-message">{error}</div>}
+            {error && <div className="mt-[5px] text-center text-[12px] text-[#ff4444]">{error}</div>}
           </div>
 
-          <button className="control-button play-btn" onClick={toggle} disabled={!ready} aria-label="Play/Pause">
+          <button className="flex size-[30px] shrink-0 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-[#333] transition-opacity hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-50" onClick={toggle} disabled={!ready} aria-label="Play/Pause">
             {playing ? (
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <rect x="6" y="4" width="4" height="16"></rect>

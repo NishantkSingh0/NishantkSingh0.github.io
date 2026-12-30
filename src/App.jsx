@@ -7,6 +7,7 @@ import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import ResearchInterests from "./components/ResearchInterests";
 import Projects from "./components/Projects";
+import FullstackProjects from "./components/FullstackProjects";
 import Education from "./components/Education";
 import Certificates from "./components/Certificates";
 import Footer from "./components/Footer";
@@ -81,13 +82,14 @@ export default function App() {
       <Experience />
       <ResearchInterests />
       <Projects />
+      <FullstackProjects />
       <Education />
       <Certificates />
       <Footer />
       <a
         href="#home"
         aria-label="ScrollTop"
-        className={`fas fa-angle-up ${showTop ? "active" : ""}`}
+        className={`fas fa-angle-up fixed right-5 z-[1000] rounded-full bg-[#2528c2] px-[1.5rem] py-[1.3rem] text-[2rem] text-white transition-[top] duration-1000 ${showTop ? "top-[calc(100%-12rem)]" : "top-[-140%]"}`}
         id="scroll-top"
         onClick={scrollTop}
       ></a>

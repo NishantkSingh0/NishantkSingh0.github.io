@@ -21,7 +21,12 @@ export default function Tilt({ children, className = "", max = 15 }) {
   };
 
   return (
-    <div ref={ref} className={`tilt ${className}`} onMouseMove={handleMove} onMouseLeave={handleLeave}>
+    <div
+      ref={ref}
+      className={`[transform:perspective(1000px)_rotateX(0deg)_rotateY(0deg)] [transform-style:preserve-3d] transition-transform duration-300 ${className}`}
+      onMouseMove={handleMove}
+      onMouseLeave={handleLeave}
+    >
       {children}
     </div>
   );

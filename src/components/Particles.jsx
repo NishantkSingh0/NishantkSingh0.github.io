@@ -162,5 +162,5 @@ export default function Particles() {
     };
   }, []);
 
-  return <canvas ref={canvasRef} id="particles-js" />;
+  return <canvas ref={canvasRef} id="particles-js" className="absolute inset-0 h-full w-full" />;
 }

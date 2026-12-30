@@ -122,6 +122,10 @@ export const skills = [
   { name: "ScikitLearn", icon: "/Images/ScikitLearn.png", w: 50, h: 50 },
   { name: "C/C++", icon: "/Images/CPP.png", w: 50, h: 50 },
   { name: "JS", icon: "/Images/JavaScript.png", w: 50, h: 50 },
+  { name: "Redis", iconClass: "fas fa-database" },
+  { name: "PGSQL", iconClass: "fas fa-database" },
+  { name: "SQL", icon: "/Images/SQL_Badge.png", w: 50, h: 50 },
+  { name: "MongoDB", iconClass: "fas fa-database" },
 ];
 
 export const experiences = [
@@ -245,6 +249,106 @@ export const projects = [
     ],
   },
 ];
+
+
+export const fullstackProjects = [
+  {
+    id: "oaknore",
+    name: "Crafted Oak & Ore",
+    tag: "Luxury Furniture · Atelier",
+    emoji: "🪑",
+    gradientClass: "bg-[linear-gradient(140deg,#141a2e,#3d4a76_55%,#8ea0cf)]",
+    about:
+      "A luxury furniture and interiors platform featuring bespoke collections, custom enquiries, departmental workflows and integrated IMS operations.",
+    navigateUrl: "https://www.google.com/search?q=crafted+oak+and+ore",
+    githubUrl: "Private",
+    images: [
+      "/Fullstack/oaknore-1.jpg",
+      "/Fullstack/oaknore-2.jpg",
+      "/Fullstack/oaknore-3.jpg",
+      "/Fullstack/oaknore-4.jpg",
+      "/Fullstack/oaknore-5.jpg",
+    ],
+  },
+  {
+    id: "ims-oaknore",
+    name: "OAKnORE IMS",
+    tag: "Internal Platform · Inventory",
+    emoji: "📦",
+    gradientClass: "bg-[linear-gradient(140deg,#101828,#23304d_55%,#5b7bc0)]",
+    about:
+      "An integrated business management system combining inventory, billing, staff management and six connected operational modules.",
+    navigateUrl: "https://ims.oaknore.in/",
+    githubUrl: "Private",
+    images: [
+      "/Fullstack/ims-1.jpg",
+      "/Fullstack/ims-2.jpg",
+      "/Fullstack/ims-3.jpg",
+    ],
+  },
+  {
+    id: "schedularpro",
+    name: "Schedular.AI",
+    tag: "AI SaaS · Hiring",
+    emoji: "🎙️",
+    gradientClass: "bg-[linear-gradient(140deg,#1e1440,#6d28d9_55%,#f472b6)]",
+    about:
+      "An AI-powered interview platform featuring adaptive interviews, automated candidate scoring, live dashboards and resume building.",
+    navigateUrl: "https://www.schedular.pro/",
+    githubUrl: "Private",
+    images: [
+      "/Fullstack/schedularpro-1.jpg",
+      "/Fullstack/schedularpro-2.jpg",
+    ],
+  },
+  {
+    id: "bronzeco",
+    name: "The Bronze Co.",
+    tag: "Kansa Serveware · D2C",
+    emoji: "🏺",
+    gradientClass: "bg-[linear-gradient(140deg,#241a10,#8c6239_55%,#d9b98c)]",
+    about:
+      "A premium Kansa storefront featuring artisan collections, product authenticity, gifting experiences and B2B enquiries.",
+    navigateUrl: "https://www.google.com/search?q=the+bronze+company",
+    githubUrl: "Private",
+    images: [
+      "/Fullstack/bronzeco-1.jpg",
+      "/Fullstack/bronzeco-2.jpg",
+    ],
+  },
+  {
+    id: "royaldesigns",
+    name: "RoyalDesigns",
+    tag: "Luxury Attire · Studio",
+    emoji: "🧥",
+    gradientClass: "bg-[linear-gradient(140deg,#221c15,#7a5c3e_55%,#cfa970)]",
+    about:
+      "A luxury hospitality attire platform showcasing bespoke hotel uniforms, collections, services and career opportunities.",
+    navigateUrl: "https://www.google.com/search?q=royal+designs+org",
+    githubUrl: "Private",
+    images: [
+      "/Fullstack/royaldesigns-1.jpg",
+      "/Fullstack/royaldesigns-2.jpg",
+      "/Fullstack/royaldesigns-3.jpg",
+      "/Fullstack/royaldesigns-4.jpg",
+    ],
+  },
+  {
+    id: "oaknorehrm",
+    name: "Oak & Ore HRM",
+    tag: "Human Resource Management · Enterprise",
+    emoji: "👥",
+    gradientClass: "bg-[linear-gradient(140deg,#17251f,#426b55_55%,#a8c5a2)]",
+    about:
+      "An enterprise HR management platform for employee records, attendance, leave management, payroll and workforce administration.",
+    navigateUrl: "https://hrm.oaknore.in",
+    githubUrl: "Private",
+    images: [
+      "/Fullstack/oaknore-hrm-1.jpg",
+      "/Fullstack/oaknore-hrm-2.jpg",
+    ],
+  },
+]
 
 export const education = [
   {
